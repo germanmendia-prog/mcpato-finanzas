@@ -467,6 +467,65 @@
       font-weight: 700;
       color: var(--blue);
     }
+
+    /* ── METAS DE GASTO ── */
+    .goal-head-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .goal-pill {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+    .goal-pill.ok   { background: var(--green-pale); color: #006644; }
+    .goal-pill.warn { background: var(--amber-pale); color: #946300; }
+    .goal-pill.over { background: var(--red-pale);   color: var(--red); }
+    .goal-pace {
+      font-size: 11px;
+      color: var(--text-mid);
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+    .goal-sep {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--text-light);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin: 14px 0 4px;
+    }
+    .goal-row { padding: 9px 0; border-bottom: 1px solid var(--beige); }
+    .goal-row:last-child { border-bottom: none; }
+    .goal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .goal-name { font-size: 13px; font-weight: 600; }
+    .goal-amt  { font-size: 12px; color: var(--text-mid); white-space: nowrap; }
+    .goal-amt b { color: var(--text); font-weight: 800; }
+    .goal-foot {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      margin-top: 4px;
+      color: var(--text-mid);
+    }
+    .goal-foot .st-ok   { color: #006644; font-weight: 700; }
+    .goal-foot .st-warn { color: #946300; font-weight: 700; }
+    .goal-foot .st-over { color: var(--red); font-weight: 700; }
+    .goal-note {
+      font-size: 11px;
+      color: var(--text-light);
+      margin-top: 10px;
+      line-height: 1.4;
+    }
   </style>
 </head>
 <body>
@@ -545,6 +604,12 @@
       <span>Disponible</span>
       <span id="salaryAvailable">Q 31,000</span>
     </div>
+  </div>
+
+  <!-- META DE GASTO + RUBROS -->
+  <div class="card" id="goalCard">
+    <div class="card-title">Meta de gasto del mes</div>
+    <div id="goalBody"></div>
   </div>
 
   <!-- CATEGORÍAS -->
@@ -646,6 +711,22 @@
 // ── CONFIG ──────────────────────────────────────
 const SALARY = 31000;
 const USD_RATE = 7.75;
+
+// Presupuesto mensual (nov 2026). La meta total es la suma de las metas por rubro.
+// Fuera de la meta: 'Hogar' (pago del apartamento, es un gasto fijo).
+// Servicios (luz, internet, celular) e imprevistos (Q2,000 en total) se reservan aparte, no pasan por tarjeta.
+// Cualquier categoría nueva que no esté en la lista cae en el rubro con catchAll.
+const BUDGET = {
+  excluded: ['Hogar'],
+  rubros: [
+    { name: 'Super y hogar',                   icon: '🛒', goal: 2500, cats: ['Supermercado'] },
+    { name: 'Gasolina o carga',                icon: '⛽', goal: 400,  cats: ['Gasolina'] },
+    { name: 'Restaurantes y café',             icon: '🍽️', goal: 2500, cats: ['Restaurante', 'Café'] },
+    { name: 'Salud, belleza y deporte',        icon: '🏃', goal: 1800, cats: ['Salud', 'Belleza', 'Deportes'] },
+    { name: 'Compras, suscripciones y regalos', icon: '🛍️', goal: 2100, cats: ['Online/Q', 'Online/USD', 'Regalos'] },
+    { name: 'Viajes, transporte y otros',      icon: '✈️', goal: 2500, cats: ['Transporte', 'Otros'], catchAll: true },
+  ],
+};
 
 const CATEGORIES = {
   'Restaurante':    { icon: '🍽️', bg: '#FFF0E6', color: '#974F0C' },
@@ -819,6 +900,8 @@ function renderDashboard(monthTx) {
   bar.className = 'bar-fill' + (pct >= 90 ? ' danger' : pct >= 70 ? ' warning' : '');
   document.getElementById('salaryAvailable').textContent = fmtQ(Math.max(SALARY - totalQ, 0));
 
+  renderGoals(monthTx);
+
   // categories
   const catMap = {};
   monthTx.forEach(t => {
@@ -856,6 +939,93 @@ function renderDashboard(monthTx) {
         <div class="cat-amount">${fmtQ(data.total)}</div>
       </div>`;
   }).join('');
+}
+
+// ── METAS DE GASTO ───────────────────────────────
+function rubroOf(cat) {
+  if (BUDGET.excluded.includes(cat)) return null;
+  return BUDGET.rubros.find(r => r.cats.includes(cat))
+      || BUDGET.rubros.find(r => r.catchAll);
+}
+
+function goalState(pct) {
+  if (pct > 100) return { pill: 'over', st: 'st-over', bar: ' danger',  label: 'Te pasaste' };
+  if (pct >= 80) return { pill: 'warn', st: 'st-warn', bar: ' warning', label: 'Cerca del límite' };
+  return               { pill: 'ok',   st: 'st-ok',   bar: '',         label: 'Dentro de la meta' };
+}
+
+function remainingText(goal, spent) {
+  const diff = goal - spent;
+  return diff >= 0 ? 'Te quedan ' + fmtQ(diff) : 'Te pasaste por ' + fmtQ(-diff);
+}
+
+function renderGoals(monthTx) {
+  const goalTotal = BUDGET.rubros.reduce((s, r) => s + r.goal, 0);
+  const spent = {};
+  BUDGET.rubros.forEach(r => { spent[r.name] = 0; });
+  let excludedQ = 0;
+
+  monthTx.forEach(t => {
+    const r = rubroOf(t.category || 'Otros');
+    if (!r) { excludedQ += toQ(t); return; }
+    spent[r.name] += toQ(t);
+  });
+
+  const totalSpent = Object.values(spent).reduce((a, b) => a + b, 0);
+  const pct  = goalTotal ? totalSpent / goalTotal * 100 : 0;
+  const st   = goalState(pct);
+
+  // ritmo ideal: solo para el mes en curso
+  let paceHtml = '';
+  if (currentMonth === todayMonth()) {
+    const now = new Date();
+    const [y, m] = currentMonth.split('-').map(Number);
+    const dim = new Date(y, m, 0).getDate();
+    const expected = goalTotal * now.getDate() / dim;
+    const rel = totalSpent > expected ? 'vas por encima del ritmo' : 'vas por debajo del ritmo';
+    paceHtml = `<div class="goal-pace">Día ${now.getDate()} de ${dim}: el ritmo ideal es ${fmtQ(expected)}, ${rel}.</div>`;
+  }
+
+  const rows = BUDGET.rubros.map(r => {
+    const s   = spent[r.name];
+    const p   = r.goal ? s / r.goal * 100 : 0;
+    const rs  = goalState(p);
+    return `
+      <div class="goal-row">
+        <div class="goal-head">
+          <span class="goal-name">${r.icon} ${r.name}</span>
+          <span class="goal-amt"><b>${fmtQ(s)}</b> / Q ${r.goal.toLocaleString('es-GT')}</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill${rs.bar}" style="width:${Math.min(p, 100)}%"></div></div>
+        <div class="goal-foot">
+          <span class="${rs.st}">${p.toFixed(0)}% · ${rs.label}</span>
+          <span>${remainingText(r.goal, s)}</span>
+        </div>
+      </div>`;
+  }).join('');
+
+  const excludedHtml = excludedQ > 0
+    ? `<div class="goal-note">Fuera de la meta: ${BUDGET.excluded.join(', ')} (${fmtQ(excludedQ)}). Es gasto fijo del apartamento.</div>`
+    : '';
+
+  document.getElementById('goalBody').innerHTML = `
+    <div class="goal-head-top">
+      <span class="salary-label">Gasto vs meta</span>
+      <span class="goal-pill ${st.pill}">${st.label} · ${pct.toFixed(0)}%</span>
+    </div>
+    <div class="bar-track"><div class="bar-fill${st.bar}" style="width:${Math.min(pct, 100)}%"></div></div>
+    <div class="bar-labels">
+      <span>${fmtQ(totalSpent)}</span>
+      <span>Meta: ${fmtQ(goalTotal)}</span>
+    </div>
+    <div class="totals-row">
+      <span>${totalSpent > goalTotal ? 'Te pasaste' : 'Te quedan'}</span>
+      <span>${fmtQ(Math.abs(goalTotal - totalSpent))}</span>
+    </div>
+    ${paceHtml}
+    <div class="goal-sep">Metas por rubro</div>
+    ${rows}
+    ${excludedHtml}`;
 }
 
 // ── HISTORIAL ────────────────────────────────────
