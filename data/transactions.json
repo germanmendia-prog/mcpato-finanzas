@@ -4849,6 +4849,1296 @@
       "merchant": "NETFLIX.COM",
       "category": "Online/USD",
       "source": "real"
+    },
+    {
+      "id": "tx_0486",
+      "date": "2026-10-28",
+      "time": "07:39",
+      "currency": "USD",
+      "amount": 10.68,
+      "merchant": "UBER EATS COSTA RICA",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0487",
+      "date": "2026-10-28",
+      "time": "19:56",
+      "currency": "Q",
+      "amount": 75.0,
+      "merchant": "DOMINOS 14047 SAN LUCA",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0488",
+      "date": "2026-10-30",
+      "time": "08:10",
+      "currency": "USD",
+      "amount": 30.99,
+      "merchant": "UBER EATS COSTA RICA",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0489",
+      "date": "2026-10-30",
+      "time": "09:21",
+      "currency": "Q",
+      "amount": 190.5,
+      "merchant": "F CRUZ VERDE SN LUCAS2",
+      "category": "Salud",
+      "source": "real"
+    },
+    {
+      "id": "tx_0490",
+      "date": "2026-11-03",
+      "time": "10:08",
+      "currency": "Q",
+      "amount": 811.6,
+      "merchant": "PRICESMART SAN CRISTOB",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0491",
+      "date": "2026-11-03",
+      "time": "13:17",
+      "currency": "Q",
+      "amount": 10.0,
+      "merchant": "PARQUEO LAS PUERTAS SA",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0492",
+      "date": "2026-11-03",
+      "time": "22:45",
+      "currency": "Q",
+      "amount": 74.0,
+      "merchant": "BURGER KING R1 ZONA 9",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0493",
+      "date": "2026-11-04",
+      "time": "11:24",
+      "currency": "USD",
+      "amount": 20.0,
+      "merchant": "APPLE.COM/BILL",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0494",
+      "date": "2026-11-04",
+      "time": "13:46",
+      "currency": "USD",
+      "amount": 16.99,
+      "merchant": "DISNEY PLUS RECURRING",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0495",
+      "date": "2026-11-04",
+      "time": "15:59",
+      "currency": "USD",
+      "amount": 37.49,
+      "merchant": "UBER EATS COSTA RICA",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0496",
+      "date": "2026-11-04",
+      "time": "20:01",
+      "currency": "Q",
+      "amount": 171.72,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0497",
+      "date": "2026-11-04",
+      "time": "23:21",
+      "currency": "Q",
+      "amount": 359.07,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0498",
+      "date": "2026-11-06",
+      "time": "12:53",
+      "currency": "Q",
+      "amount": 39.0,
+      "merchant": "DOMINOS 14047 SAN LUCA",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0499",
+      "date": "2026-11-07",
+      "time": "13:49",
+      "currency": "Q",
+      "amount": 73.5,
+      "merchant": "PAIZ EL NARANJO",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0500",
+      "date": "2026-11-07",
+      "time": "15:05",
+      "currency": "Q",
+      "amount": 150.0,
+      "merchant": "DOMINOS EL NARANJO",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0501",
+      "date": "2026-11-08",
+      "time": "15:57",
+      "currency": "Q",
+      "amount": 469.7,
+      "merchant": "FRIDAS VIDERE",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0502",
+      "date": "2026-11-08",
+      "time": "16:40",
+      "currency": "Q",
+      "amount": 20.0,
+      "merchant": "INMOBILIARIA LAS ACACI",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0503",
+      "date": "2026-11-08",
+      "time": "17:07",
+      "currency": "Q",
+      "amount": 5.0,
+      "merchant": "PARQUEO PRADERA KIOSKO",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0504",
+      "date": "2026-11-08",
+      "time": "18:47",
+      "currency": "Q",
+      "amount": 25.0,
+      "merchant": "PARQUEO CAYALA",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0505",
+      "date": "2026-11-09",
+      "time": "11:40",
+      "currency": "Q",
+      "amount": 32.0,
+      "merchant": "& CAFE LAS AMERICAS",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0506",
+      "date": "2026-11-09",
+      "time": "11:47",
+      "currency": "Q",
+      "amount": 10.0,
+      "merchant": "AVIA PARQUEO",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0507",
+      "date": "2026-11-09",
+      "time": "14:14",
+      "currency": "Q",
+      "amount": 38.0,
+      "merchant": "PARQUEOS TOPACIO",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0508",
+      "date": "2026-11-09",
+      "time": "14:42",
+      "currency": "Q",
+      "amount": 61.0,
+      "merchant": "MCDONALDS PASEO ZONA 1",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0509",
+      "date": "2026-11-09",
+      "time": "20:36",
+      "currency": "Q",
+      "amount": 25.0,
+      "merchant": "DECIMA PLAZA PARQUEO",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0510",
+      "date": "2026-11-10",
+      "time": "11:19",
+      "currency": "Q",
+      "amount": 5.0,
+      "merchant": "PARQUEO MEGACENTRO EPR",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0511",
+      "date": "2026-11-10",
+      "time": "12:39",
+      "currency": "Q",
+      "amount": 61.0,
+      "merchant": "MCDONALDS PASEO ZONA 1",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0512",
+      "date": "2026-11-10",
+      "time": "17:12",
+      "currency": "Q",
+      "amount": 7449.0,
+      "merchant": "MAX 3 PAGOS CONTADO",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0513",
+      "date": "2026-11-10",
+      "time": "18:20",
+      "currency": "Q",
+      "amount": 15.0,
+      "merchant": "DECIMA PLAZA PARQUEO",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0514",
+      "date": "2026-11-12",
+      "time": "17:09",
+      "currency": "Q",
+      "amount": 124.0,
+      "merchant": "STARBUCKS ROOSEVELT",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0515",
+      "date": "2026-11-13",
+      "time": "12:21",
+      "currency": "Q",
+      "amount": 400.0,
+      "merchant": "BLACK BOX SAN CRISTOBA",
+      "category": "Deportes",
+      "source": "real"
+    },
+    {
+      "id": "tx_0516",
+      "date": "2026-11-13",
+      "time": "15:57",
+      "currency": "Q",
+      "amount": 448.0,
+      "merchant": "REST ALTUNA Z 10",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0517",
+      "date": "2026-11-13",
+      "time": "22:20",
+      "currency": "Q",
+      "amount": 20.0,
+      "merchant": "AVIA PARQUEO",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0518",
+      "date": "2026-11-14",
+      "time": "00:31",
+      "currency": "USD",
+      "amount": 449.16,
+      "merchant": "AVIANCA PANAMÁ",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0519",
+      "date": "2026-11-14",
+      "time": "10:53",
+      "currency": "USD",
+      "amount": 12.36,
+      "merchant": "UBER EATS COSTA RICA",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0520",
+      "date": "2026-11-14",
+      "time": "18:03",
+      "currency": "Q",
+      "amount": 492.0,
+      "merchant": "NOVEX PROCERES",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0521",
+      "date": "2026-11-14",
+      "time": "18:37",
+      "currency": "Q",
+      "amount": 6025.0,
+      "merchant": "MAX PLAZA DECIMA.",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0522",
+      "date": "2026-11-15",
+      "time": "09:02",
+      "currency": "Q",
+      "amount": 1000.0,
+      "merchant": "NOVEX SAN CRISTOBAL",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0523",
+      "date": "2026-11-17",
+      "time": "07:32",
+      "currency": "Q",
+      "amount": 76.8,
+      "merchant": "LA TORRE MILPAS ALTAS",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0524",
+      "date": "2026-11-17",
+      "time": "07:47",
+      "currency": "Q",
+      "amount": 200.0,
+      "merchant": "ENERGIA SAN LUCAS",
+      "category": "Gasolina",
+      "source": "real"
+    },
+    {
+      "id": "tx_0525",
+      "date": "2026-11-17",
+      "time": "13:24",
+      "currency": "Q",
+      "amount": 69.0,
+      "merchant": "BURGER KING R19 AMERIC",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0526",
+      "date": "2026-11-17",
+      "time": "17:06",
+      "currency": "Q",
+      "amount": 37.0,
+      "merchant": "STARBUCKS LAS AMERICAS",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0527",
+      "date": "2026-11-17",
+      "time": "21:30",
+      "currency": "USD",
+      "amount": 1.99,
+      "merchant": "APPLE.COM/BILL",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0528",
+      "date": "2026-11-18",
+      "time": "06:30",
+      "currency": "Q",
+      "amount": 32.0,
+      "merchant": "STARBUCKS SAN CRISTOBA",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0529",
+      "date": "2026-11-18",
+      "time": "18:42",
+      "currency": "Q",
+      "amount": 30.0,
+      "merchant": "MCDONALDS PASEO ZONA 1",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0530",
+      "date": "2026-11-20",
+      "time": "01:07",
+      "currency": "USD",
+      "amount": 2.99,
+      "merchant": "APPLE.COM/BILL",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0531",
+      "date": "2026-11-20",
+      "time": "06:29",
+      "currency": "Q",
+      "amount": 37.0,
+      "merchant": "STARBUCKS SAN CRISTOBA",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0532",
+      "date": "2026-11-20",
+      "time": "13:45",
+      "currency": "Q",
+      "amount": 15.0,
+      "merchant": "SUPER AGUA VIVA",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0533",
+      "date": "2026-11-20",
+      "time": "18:20",
+      "currency": "USD",
+      "amount": 15.16,
+      "merchant": "AMAZON PRIME PMTS",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0534",
+      "date": "2026-11-20",
+      "time": "20:08",
+      "currency": "Q",
+      "amount": 354.6,
+      "merchant": "TREFRATELLI ZONA 14",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0535",
+      "date": "2026-11-21",
+      "time": "10:57",
+      "currency": "Q",
+      "amount": 43.0,
+      "merchant": "STARBUCKS 20 CALLE",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0536",
+      "date": "2026-11-21",
+      "time": "11:56",
+      "currency": "Q",
+      "amount": 130.0,
+      "merchant": "THE SHAVE BARBERS. LA",
+      "category": "Belleza",
+      "source": "real"
+    },
+    {
+      "id": "tx_0537",
+      "date": "2026-11-21",
+      "time": "12:17",
+      "currency": "Q",
+      "amount": 266.35,
+      "merchant": "LA TORRE FUTECA ZONA 1",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0538",
+      "date": "2026-11-21",
+      "time": "15:01",
+      "currency": "USD",
+      "amount": 72.7,
+      "merchant": "UBER B.V.",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0539",
+      "date": "2026-11-21",
+      "time": "20:01",
+      "currency": "Q",
+      "amount": 30.0,
+      "merchant": "LLAO LLAO ZONA 14",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0540",
+      "date": "2026-11-21",
+      "time": "20:57",
+      "currency": "USD",
+      "amount": 107.99,
+      "merchant": "PLAYSTATION",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0541",
+      "date": "2026-11-22",
+      "time": "14:31",
+      "currency": "Q",
+      "amount": 10.0,
+      "merchant": "CLARO OAKLAND XT",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0542",
+      "date": "2026-11-22",
+      "time": "16:21",
+      "currency": "Q",
+      "amount": 52.0,
+      "merchant": "MCDONALD'S ROOSEVELT 1",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0543",
+      "date": "2026-11-23",
+      "time": "06:42",
+      "currency": "Q",
+      "amount": 221.88,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0544",
+      "date": "2026-11-23",
+      "time": "10:51",
+      "currency": "USD",
+      "amount": 51.99,
+      "merchant": "PLAYSTATION",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0545",
+      "date": "2026-11-23",
+      "time": "13:50",
+      "currency": "Q",
+      "amount": 58.0,
+      "merchant": "DOLLARCITY LAS AMERICA",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0546",
+      "date": "2026-11-23",
+      "time": "17:08",
+      "currency": "Q",
+      "amount": 47.0,
+      "merchant": "STARBUCKS LAS AMERICAS",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0547",
+      "date": "2026-11-23",
+      "time": "20:24",
+      "currency": "Q",
+      "amount": 111.0,
+      "merchant": "MCDONALDS PASEO ZONA 1",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0548",
+      "date": "2026-11-23",
+      "time": "21:52",
+      "currency": "Q",
+      "amount": 2969.32,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0549",
+      "date": "2026-11-25",
+      "time": "04:03",
+      "currency": "USD",
+      "amount": 26.99,
+      "merchant": "NETFLIX.COM",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0550",
+      "date": "2026-11-25",
+      "time": "12:55",
+      "currency": "USD",
+      "amount": 10.34,
+      "merchant": "UBER B.V.",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0551",
+      "date": "2026-11-25",
+      "time": "20:35",
+      "currency": "USD",
+      "amount": 78.0,
+      "merchant": "DUTY FREE SPN GUATEMAL",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0552",
+      "date": "2026-11-25",
+      "time": "20:38",
+      "currency": "USD",
+      "amount": 15.0,
+      "merchant": "DUTY FREE SPN GUATEMAL",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0553",
+      "date": "2026-11-26",
+      "time": "15:25",
+      "currency": "USD",
+      "amount": 63.68,
+      "merchant": "FRG*NBASTORE.COM",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0554",
+      "date": "2026-11-26",
+      "time": "17:52",
+      "currency": "USD",
+      "amount": 23.63,
+      "merchant": "WALMART",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0555",
+      "date": "2026-11-26",
+      "time": "18:39",
+      "currency": "USD",
+      "amount": 18.7,
+      "merchant": "AUTO MERCADO",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0556",
+      "date": "2026-11-27",
+      "time": "19:42",
+      "currency": "USD",
+      "amount": 63.86,
+      "merchant": "UBER EATS COSTA RICA",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0557",
+      "date": "2026-11-27",
+      "time": "21:38",
+      "currency": "USD",
+      "amount": 30.28,
+      "merchant": "FRESH MARKET BELLO HOR",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0558",
+      "date": "2026-11-28",
+      "time": "03:55",
+      "currency": "Q",
+      "amount": 421.1,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0559",
+      "date": "2026-11-28",
+      "time": "08:25",
+      "currency": "USD",
+      "amount": 27.92,
+      "merchant": "RESTAURANTE CABALLO BL",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0560",
+      "date": "2026-11-28",
+      "time": "16:58",
+      "currency": "USD",
+      "amount": 90.18,
+      "merchant": "COCO LOCO",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0561",
+      "date": "2026-11-29",
+      "time": "17:01",
+      "currency": "USD",
+      "amount": 80.79,
+      "merchant": "COCO LOCO",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0562",
+      "date": "2026-11-29",
+      "time": "17:56",
+      "currency": "USD",
+      "amount": 18.66,
+      "merchant": "SUPER LA MURALLA 3",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0563",
+      "date": "2026-11-29",
+      "time": "20:55",
+      "currency": "Q",
+      "amount": 439.46,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0564",
+      "date": "2026-11-30",
+      "time": "14:40",
+      "currency": "USD",
+      "amount": 4.09,
+      "merchant": "QUICK STOP TEMPISQUE",
+      "category": "Gasolina",
+      "source": "real"
+    },
+    {
+      "id": "tx_0565",
+      "date": "2026-11-30",
+      "time": "14:52",
+      "currency": "Q",
+      "amount": 312.42,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0566",
+      "date": "2026-11-30",
+      "time": "15:11",
+      "currency": "Q",
+      "amount": 6374.5,
+      "merchant": "BEDS Y DREAMS GUATEMALA",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0567",
+      "date": "2026-11-30",
+      "time": "16:47",
+      "currency": "Q",
+      "amount": 173.83,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0568",
+      "date": "2026-11-30",
+      "time": "20:24",
+      "currency": "USD",
+      "amount": 29.69,
+      "merchant": "FRESH MARKET TREJOS MO",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0569",
+      "date": "2026-11-30",
+      "time": "22:17",
+      "currency": "USD",
+      "amount": 15.83,
+      "merchant": "UBER EATS COSTA RICA",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0570",
+      "date": "2026-11-30",
+      "time": "22:45",
+      "currency": "Q",
+      "amount": 394.53,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0571",
+      "date": "2026-12-01",
+      "time": "02:54",
+      "currency": "Q",
+      "amount": 171.8,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0572",
+      "date": "2026-12-01",
+      "time": "03:49",
+      "currency": "Q",
+      "amount": 325.0,
+      "merchant": "STAY HUNGRY",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0573",
+      "date": "2026-12-01",
+      "time": "08:04",
+      "currency": "Q",
+      "amount": 300.78,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0574",
+      "date": "2026-12-01",
+      "time": "16:07",
+      "currency": "USD",
+      "amount": 62.62,
+      "merchant": "ALBERTA S",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0575",
+      "date": "2026-12-01",
+      "time": "16:11",
+      "currency": "USD",
+      "amount": 5.0,
+      "merchant": "SABORES DE LA CHILENA",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0576",
+      "date": "2026-12-01",
+      "time": "16:56",
+      "currency": "USD",
+      "amount": 70.2,
+      "merchant": "LIBRERIA INTERNACIONAL",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0577",
+      "date": "2026-12-01",
+      "time": "17:40",
+      "currency": "USD",
+      "amount": 18.66,
+      "merchant": "FARMACIA SUCRE MULTIPL",
+      "category": "Salud",
+      "source": "real"
+    },
+    {
+      "id": "tx_0578",
+      "date": "2026-12-01",
+      "time": "18:21",
+      "currency": "USD",
+      "amount": 251.46,
+      "merchant": "PRICE SMART",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0579",
+      "date": "2026-12-01",
+      "time": "19:20",
+      "currency": "USD",
+      "amount": 9.99,
+      "merchant": "SPOTIFY",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0580",
+      "date": "2026-12-02",
+      "time": "00:06",
+      "currency": "Q",
+      "amount": 470.78,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0581",
+      "date": "2026-12-02",
+      "time": "02:59",
+      "currency": "Q",
+      "amount": 282.81,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0582",
+      "date": "2026-12-02",
+      "time": "04:48",
+      "currency": "Q",
+      "amount": 300.78,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0583",
+      "date": "2026-12-02",
+      "time": "11:57",
+      "currency": "Q",
+      "amount": 123.18,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0584",
+      "date": "2026-12-02",
+      "time": "11:57",
+      "currency": "Q",
+      "amount": 604.08,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0585",
+      "date": "2026-12-02",
+      "time": "11:57",
+      "currency": "Q",
+      "amount": 312.75,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0586",
+      "date": "2026-12-02",
+      "time": "13:21",
+      "currency": "USD",
+      "amount": 16.85,
+      "merchant": "LA CASONA DE LALY SAN",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0587",
+      "date": "2026-12-02",
+      "time": "18:09",
+      "currency": "USD",
+      "amount": 15.37,
+      "merchant": "UBER BV USD-USD COSTA",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0588",
+      "date": "2026-12-02",
+      "time": "19:12",
+      "currency": "USD",
+      "amount": 9.83,
+      "merchant": "UBER BV USD-USD COSTA",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0589",
+      "date": "2026-12-02",
+      "time": "22:01",
+      "currency": "USD",
+      "amount": 45.52,
+      "merchant": "HENRYS",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0590",
+      "date": "2026-12-02",
+      "time": "22:16",
+      "currency": "USD",
+      "amount": 9.47,
+      "merchant": "UBER BV USD-USD COSTA",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0591",
+      "date": "2026-12-03",
+      "time": "04:45",
+      "currency": "Q",
+      "amount": 154.3,
+      "merchant": "AMAZON GUATEMALA",
+      "category": "Online/Q",
+      "source": "real"
+    },
+    {
+      "id": "tx_0592",
+      "date": "2026-12-03",
+      "time": "07:22",
+      "currency": "USD",
+      "amount": 6.3,
+      "merchant": "UBER BV USD-USD COSTA",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0593",
+      "date": "2026-12-03",
+      "time": "13:10",
+      "currency": "USD",
+      "amount": 25.95,
+      "merchant": "HOOLIGANS MULTIPLAZA E",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0594",
+      "date": "2026-12-03",
+      "time": "16:39",
+      "currency": "USD",
+      "amount": 5.46,
+      "merchant": "AUTO MERCADO MULTIPLAZ",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0595",
+      "date": "2026-12-04",
+      "time": "07:20",
+      "currency": "USD",
+      "amount": 7.44,
+      "merchant": "UBER BV USD-USD COSTA",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0596",
+      "date": "2026-12-04",
+      "time": "11:23",
+      "currency": "USD",
+      "amount": 20.0,
+      "merchant": "APPLE.COM/BILL",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0597",
+      "date": "2026-12-04",
+      "time": "12:38",
+      "currency": "USD",
+      "amount": 16.12,
+      "merchant": "KIMCHIS",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0598",
+      "date": "2026-12-04",
+      "time": "14:44",
+      "currency": "USD",
+      "amount": 17.17,
+      "merchant": "UBER BV USD-USD COSTA",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0599",
+      "date": "2026-12-04",
+      "time": "14:53",
+      "currency": "USD",
+      "amount": 16.99,
+      "merchant": "DISNEY PLUS RECURRING",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0600",
+      "date": "2026-12-04",
+      "time": "19:35",
+      "currency": "USD",
+      "amount": 48.6,
+      "merchant": "VINDI GUACHIPELIN",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0601",
+      "date": "2026-12-05",
+      "time": "12:55",
+      "currency": "USD",
+      "amount": 13.56,
+      "merchant": "UBER BV USD-USD COSTA",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0602",
+      "date": "2026-12-05",
+      "time": "13:18",
+      "currency": "USD",
+      "amount": 5.23,
+      "merchant": "HELADERIA LA ESTACION",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0603",
+      "date": "2026-12-06",
+      "time": "14:20",
+      "currency": "USD",
+      "amount": 29.48,
+      "merchant": "CHICKEN Y FRIES ATO SJ",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0604",
+      "date": "2026-12-06",
+      "time": "14:56",
+      "currency": "USD",
+      "amount": 35.0,
+      "merchant": "DUTY FREE IMAS CR AIJS",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0605",
+      "date": "2026-12-07",
+      "time": "08:56",
+      "currency": "Q",
+      "amount": 32.0,
+      "merchant": "STARBUCKS LAS AMERICAS",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0606",
+      "date": "2026-12-07",
+      "time": "13:22",
+      "currency": "USD",
+      "amount": 12.43,
+      "merchant": "UBER B.V.",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0607",
+      "date": "2026-12-07",
+      "time": "13:24",
+      "currency": "Q",
+      "amount": 180.0,
+      "merchant": "BURGER KING R19 AMERIC",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0608",
+      "date": "2026-12-07",
+      "time": "21:14",
+      "currency": "Q",
+      "amount": 167.15,
+      "merchant": "MONTANOS ZONA 10",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0609",
+      "date": "2026-12-08",
+      "time": "07:47",
+      "currency": "Q",
+      "amount": 33.0,
+      "merchant": "STARBUCKS SAN CRISTOBA",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0610",
+      "date": "2026-12-08",
+      "time": "17:34",
+      "currency": "Q",
+      "amount": 20.0,
+      "merchant": "MCDONALDS PASEO ZONA 1",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0611",
+      "date": "2026-12-08",
+      "time": "20:10",
+      "currency": "Q",
+      "amount": 250.0,
+      "merchant": "ENERGIA SAN LUCAS",
+      "category": "Gasolina",
+      "source": "real"
+    },
+    {
+      "id": "tx_0612",
+      "date": "2026-12-09",
+      "time": "17:04",
+      "currency": "Q",
+      "amount": 38.0,
+      "merchant": "DOLLARCITY LAS AMERICA",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0613",
+      "date": "2026-12-11",
+      "time": "07:19",
+      "currency": "Q",
+      "amount": 54.0,
+      "merchant": "STARBUCKS SAN CRISTOBA",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0614",
+      "date": "2026-12-11",
+      "time": "08:49",
+      "currency": "Q",
+      "amount": 256.35,
+      "merchant": "CPX ZONA 13",
+      "category": "Otros",
+      "source": "real"
     }
   ]
 }
