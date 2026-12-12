@@ -6051,6 +6051,26 @@
       "source": "real"
     },
     {
+      "id": "tx_0615",
+      "date": "2026-12-07",
+      "time": "09:03",
+      "currency": "Q",
+      "amount": 995.65,
+      "merchant": "CPX GCAS",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0616",
+      "date": "2026-12-07",
+      "time": "09:04",
+      "currency": "Q",
+      "amount": 358.8,
+      "merchant": "CPX ZONA 13",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
       "id": "tx_0606",
       "date": "2026-12-07",
       "time": "13:22",
@@ -6111,6 +6131,16 @@
       "source": "real"
     },
     {
+      "id": "tx_0617",
+      "date": "2026-12-09",
+      "time": "07:19",
+      "currency": "Q",
+      "amount": 28.0,
+      "merchant": "STARBUCKS SAN CRISTOBA",
+      "category": "Café",
+      "source": "real"
+    },
+    {
       "id": "tx_0612",
       "date": "2026-12-09",
       "time": "17:04",
@@ -6137,6 +6167,16 @@
       "currency": "Q",
       "amount": 256.35,
       "merchant": "CPX ZONA 13",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0618",
+      "date": "2026-12-11",
+      "time": "18:22",
+      "currency": "Q",
+      "amount": 79.0,
+      "merchant": "STEREN PLAZA MAR",
       "category": "Otros",
       "source": "real"
     }
