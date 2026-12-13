@@ -6179,6 +6179,36 @@
       "merchant": "STEREN PLAZA MAR",
       "category": "Otros",
       "source": "real"
+    },
+    {
+      "id": "tx_0619",
+      "date": "2026-12-12",
+      "time": "14:05",
+      "currency": "Q",
+      "amount": 297.0,
+      "merchant": "NOVEX ROOSEVELT",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0620",
+      "date": "2026-12-12",
+      "time": "15:04",
+      "currency": "USD",
+      "amount": 13.51,
+      "merchant": "UBER B.V.",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0621",
+      "date": "2026-12-12",
+      "time": "18:30",
+      "currency": "Q",
+      "amount": 249.3,
+      "merchant": "SUPERMERCADOS LA TORRE",
+      "category": "Supermercado",
+      "source": "real"
     }
   ]
 }
