@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-13T14:20:00Z",
-  "transactions_count": 621,
-  "coverage": "2026-04-15 a 2026-12-12",
+  "last_update": "2026-12-14T14:15:00Z",
+  "transactions_count": 622,
+  "coverage": "2026-04-15 a 2026-12-13",
   "note": "Alertas BAC de Gmail (Visa 0039 y American Express). Threads anteriores a 2026-04-15 pendientes de importar."
 }

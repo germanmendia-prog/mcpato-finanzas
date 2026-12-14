@@ -6209,6 +6209,16 @@
       "merchant": "SUPERMERCADOS LA TORRE",
       "category": "Supermercado",
       "source": "real"
+    },
+    {
+      "id": "tx_0622",
+      "date": "2026-12-13",
+      "time": "12:10",
+      "currency": "Q",
+      "amount": 400.0,
+      "merchant": "BLACK BOX SAN CRISTOBA",
+      "category": "Deportes",
+      "source": "real"
     }
   ]
 }
