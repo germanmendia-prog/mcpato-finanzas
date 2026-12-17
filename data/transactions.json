@@ -6239,6 +6239,76 @@
       "merchant": "CAFE SAUL 6 AVENIDA Z",
       "category": "Café",
       "source": "real"
+    },
+    {
+      "id": "tx_0625",
+      "date": "2026-12-16",
+      "time": "08:41",
+      "currency": "Q",
+      "amount": 1858.25,
+      "merchant": "CPX ZONA 13",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0626",
+      "date": "2026-12-16",
+      "time": "11:02",
+      "currency": "Q",
+      "amount": 25.0,
+      "merchant": "PARQUEO CUARENTA Y CUA",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0627",
+      "date": "2026-12-16",
+      "time": "14:47",
+      "currency": "Q",
+      "amount": 25.0,
+      "merchant": "MCDONALDS PASEO ZONA 1",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0628",
+      "date": "2026-12-16",
+      "time": "20:38",
+      "currency": "Q",
+      "amount": 827.17,
+      "merchant": "CEMACO SAN KRIS W",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0629",
+      "date": "2026-12-16",
+      "time": "20:44",
+      "currency": "Q",
+      "amount": 15.0,
+      "merchant": "SANKRIS MALL",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0630",
+      "date": "2026-12-17",
+      "time": "08:14",
+      "currency": "Q",
+      "amount": 180.05,
+      "merchant": "CPX GCAS",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0631",
+      "date": "2026-12-17",
+      "time": "08:15",
+      "currency": "Q",
+      "amount": 127.9,
+      "merchant": "CPX ZONA 13",
+      "category": "Otros",
+      "source": "real"
     }
   ]
 }
