@@ -6309,6 +6309,46 @@
       "merchant": "CPX ZONA 13",
       "category": "Otros",
       "source": "real"
+    },
+    {
+      "id": "tx_0632",
+      "date": "2026-12-17",
+      "time": "12:48",
+      "currency": "Q",
+      "amount": 104.0,
+      "merchant": "PECCATO",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0633",
+      "date": "2026-12-17",
+      "time": "13:23",
+      "currency": "Q",
+      "amount": 58.0,
+      "merchant": "DOLLARCITY LAS AMERICA",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0634",
+      "date": "2026-12-17",
+      "time": "13:24",
+      "currency": "Q",
+      "amount": 5.0,
+      "merchant": "PLAZA AMERICAS",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0635",
+      "date": "2026-12-17",
+      "time": "14:11",
+      "currency": "USD",
+      "amount": 21.61,
+      "merchant": "UBER B.V.",
+      "category": "Transporte",
+      "source": "real"
     }
   ]
 }
