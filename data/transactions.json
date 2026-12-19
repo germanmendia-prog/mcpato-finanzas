@@ -6349,6 +6349,66 @@
       "merchant": "UBER B.V.",
       "category": "Transporte",
       "source": "real"
+    },
+    {
+      "id": "tx_0636",
+      "date": "2026-12-18",
+      "time": "13:32",
+      "currency": "Q",
+      "amount": 78.0,
+      "merchant": "DOMINOS 14047 SAN LUCA",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0637",
+      "date": "2026-12-18",
+      "time": "17:02",
+      "currency": "Q",
+      "amount": 11.85,
+      "merchant": "LA TORRE MIRAFLORES -C",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0638",
+      "date": "2026-12-18",
+      "time": "17:11",
+      "currency": "Q",
+      "amount": 229.98,
+      "merchant": "KASPERLE C.C. MIRAFLOR",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0639",
+      "date": "2026-12-18",
+      "time": "19:19",
+      "currency": "Q",
+      "amount": 827.2,
+      "merchant": "NARU MIRAFLORES",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0640",
+      "date": "2026-12-18",
+      "time": "19:33",
+      "currency": "Q",
+      "amount": 14.9,
+      "merchant": "LA TORRE MIRAFLORES -C",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0641",
+      "date": "2026-12-18",
+      "time": "23:10",
+      "currency": "Q",
+      "amount": 20.0,
+      "merchant": "PARQUEOS",
+      "category": "Transporte",
+      "source": "real"
     }
   ]
 }
