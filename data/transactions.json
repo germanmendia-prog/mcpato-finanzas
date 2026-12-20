@@ -6409,6 +6409,46 @@
       "merchant": "PARQUEOS",
       "category": "Transporte",
       "source": "real"
+    },
+    {
+      "id": "tx_0642",
+      "date": "2026-12-19",
+      "time": "11:29",
+      "currency": "Q",
+      "amount": 20.2,
+      "merchant": "SUPERMERCADOS LA TORRE",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0643",
+      "date": "2026-12-19",
+      "time": "12:47",
+      "currency": "Q",
+      "amount": 10.0,
+      "merchant": "PLAZA MADERO PROCERES",
+      "category": "Transporte",
+      "source": "real"
+    },
+    {
+      "id": "tx_0644",
+      "date": "2026-12-19",
+      "time": "13:07",
+      "currency": "USD",
+      "amount": 2.99,
+      "merchant": "APPLE.COM/BILL",
+      "category": "Online/USD",
+      "source": "real"
+    },
+    {
+      "id": "tx_0645",
+      "date": "2026-12-19",
+      "time": "18:16",
+      "currency": "Q",
+      "amount": 60.2,
+      "merchant": "PAIZ EL NARANJO",
+      "category": "Supermercado",
+      "source": "real"
     }
   ]
 }
