@@ -6449,6 +6449,16 @@
       "merchant": "PAIZ EL NARANJO",
       "category": "Supermercado",
       "source": "real"
+    },
+    {
+      "id": "tx_0646",
+      "date": "2026-12-20",
+      "time": "12:42",
+      "currency": "Q",
+      "amount": 82.0,
+      "merchant": "STARBUCKS ROOSEVELT",
+      "category": "Café",
+      "source": "real"
     }
   ]
 }
