@@ -6459,6 +6459,76 @@
       "merchant": "STARBUCKS ROOSEVELT",
       "category": "Café",
       "source": "real"
+    },
+    {
+      "id": "tx_0647",
+      "date": "2026-12-21",
+      "time": "12:54",
+      "currency": "Q",
+      "amount": 96.8,
+      "merchant": "OFBR",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0648",
+      "date": "2026-12-21",
+      "time": "13:03",
+      "currency": "Q",
+      "amount": 30.45,
+      "merchant": "LA TORRE FUTECA ZONA 1",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0649",
+      "date": "2026-12-21",
+      "time": "17:04",
+      "currency": "Q",
+      "amount": 2600.0,
+      "merchant": "BEDS Y DREAMS",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0650",
+      "date": "2026-12-21",
+      "time": "19:21",
+      "currency": "Q",
+      "amount": 88.0,
+      "merchant": "DOLLARCITY LAS AMERICA",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0651",
+      "date": "2026-12-21",
+      "time": "20:45",
+      "currency": "Q",
+      "amount": 494.0,
+      "merchant": "NEW ERA OAKLAND MALL",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0652",
+      "date": "2026-12-21",
+      "time": "21:26",
+      "currency": "Q",
+      "amount": 179.0,
+      "merchant": "ARTURO CALLE OAKLAND",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0653",
+      "date": "2026-12-21",
+      "time": "21:47",
+      "currency": "Q",
+      "amount": 61.0,
+      "merchant": "MCDONALDS BOULEVAR LIB",
+      "category": "Restaurante",
+      "source": "real"
     }
   ]
 }
