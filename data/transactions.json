@@ -6529,6 +6529,36 @@
       "merchant": "MCDONALDS BOULEVAR LIB",
       "category": "Restaurante",
       "source": "real"
+    },
+    {
+      "id": "tx_0654",
+      "date": "2026-12-23",
+      "time": "14:27",
+      "currency": "Q",
+      "amount": 61.0,
+      "merchant": "NOVEX PROCERES",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0655",
+      "date": "2026-12-23",
+      "time": "14:56",
+      "currency": "Q",
+      "amount": 38.0,
+      "merchant": "DOLLARCITY PLZ MADERO",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0656",
+      "date": "2026-12-23",
+      "time": "16:45",
+      "currency": "Q",
+      "amount": 70.0,
+      "merchant": "MCDONALDS PASEO ZONA 1",
+      "category": "Restaurante",
+      "source": "real"
     }
   ]
 }
