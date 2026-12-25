@@ -6559,6 +6559,16 @@
       "merchant": "MCDONALDS PASEO ZONA 1",
       "category": "Restaurante",
       "source": "real"
+    },
+    {
+      "id": "tx_0657",
+      "date": "2026-12-25",
+      "time": "03:37",
+      "currency": "USD",
+      "amount": 26.99,
+      "merchant": "Netflix",
+      "category": "Online/USD",
+      "source": "real"
     }
   ]
 }
