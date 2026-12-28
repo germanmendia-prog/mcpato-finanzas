@@ -6599,6 +6599,26 @@
       "merchant": "SUPERMERCADOS LA TORRE",
       "category": "Supermercado",
       "source": "real"
+    },
+    {
+      "id": "tx_0661",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "currency": "Q",
+      "amount": 62.15,
+      "merchant": "NOVEX PROCERES",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0662",
+      "date": "2026-12-27",
+      "time": "16:45",
+      "currency": "Q",
+      "amount": 181.0,
+      "merchant": "MCDONALDS PASEO ZONA 1",
+      "category": "Restaurante",
+      "source": "real"
     }
   ]
 }
