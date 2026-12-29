@@ -6619,6 +6619,66 @@
       "merchant": "MCDONALDS PASEO ZONA 1",
       "category": "Restaurante",
       "source": "real"
+    },
+    {
+      "id": "tx_0663",
+      "date": "2026-12-28",
+      "time": "14:23",
+      "currency": "Q",
+      "amount": 28.0,
+      "merchant": "STARBUCKS LAS AMERICAS",
+      "category": "Café",
+      "source": "real"
+    },
+    {
+      "id": "tx_0664",
+      "date": "2026-12-28",
+      "time": "15:55",
+      "currency": "Q",
+      "amount": 78.67,
+      "merchant": "CEMACO PLAZA CEMACO ZO",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0665",
+      "date": "2026-12-28",
+      "time": "17:42",
+      "currency": "Q",
+      "amount": 37.7,
+      "merchant": "CEMACO TIENDA LA NORIA",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0666",
+      "date": "2026-12-28",
+      "time": "19:51",
+      "currency": "Q",
+      "amount": 1343.0,
+      "merchant": "NOVEX AGUILAR BATRES",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0667",
+      "date": "2026-12-28",
+      "time": "20:25",
+      "currency": "Q",
+      "amount": 17.22,
+      "merchant": "PAIZ SAN CRISTOBAL",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0668",
+      "date": "2026-12-28",
+      "time": "21:01",
+      "currency": "Q",
+      "amount": 250.0,
+      "merchant": "ENERGIA SAN LUCAS",
+      "category": "Gasolina",
+      "source": "real"
     }
   ]
 }
