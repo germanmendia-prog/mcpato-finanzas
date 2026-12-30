@@ -6679,6 +6679,36 @@
       "merchant": "ENERGIA SAN LUCAS",
       "category": "Gasolina",
       "source": "real"
+    },
+    {
+      "id": "tx_0669",
+      "date": "2026-12-29",
+      "time": "16:13",
+      "currency": "Q",
+      "amount": 198.0,
+      "merchant": "TREFRATELLI ZONA 14 DE",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0670",
+      "date": "2026-12-29",
+      "time": "16:26",
+      "currency": "Q",
+      "amount": 14.99,
+      "merchant": "CEMACO TIENDA LA NORIA",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0671",
+      "date": "2026-12-29",
+      "time": "17:43",
+      "currency": "Q",
+      "amount": 30.0,
+      "merchant": "POPS BLV SN CRISTOBAL",
+      "category": "Café",
+      "source": "real"
     }
   ]
 }
