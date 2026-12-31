@@ -6709,6 +6709,46 @@
       "merchant": "POPS BLV SN CRISTOBAL",
       "category": "Café",
       "source": "real"
+    },
+    {
+      "id": "tx_0672",
+      "date": "2026-12-30",
+      "time": "14:33",
+      "currency": "Q",
+      "amount": 29.0,
+      "merchant": "MCDONALDS ROOSEVELT 10",
+      "category": "Restaurante",
+      "source": "real"
+    },
+    {
+      "id": "tx_0673",
+      "date": "2026-12-30",
+      "time": "17:42",
+      "currency": "Q",
+      "amount": 399.8,
+      "merchant": "EL MASTIL +",
+      "category": "Otros",
+      "source": "real"
+    },
+    {
+      "id": "tx_0674",
+      "date": "2026-12-30",
+      "time": "18:31",
+      "currency": "Q",
+      "amount": 369.37,
+      "merchant": "SUPERMERCADOS LA TORRE",
+      "category": "Supermercado",
+      "source": "real"
+    },
+    {
+      "id": "tx_0675",
+      "date": "2026-12-30",
+      "time": "19:31",
+      "currency": "Q",
+      "amount": 124.11,
+      "merchant": "LA TORRE ANTIGUA 3 CR",
+      "category": "Supermercado",
+      "source": "real"
     }
   ]
 }
