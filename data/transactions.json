@@ -6749,6 +6749,16 @@
       "merchant": "LA TORRE ANTIGUA 3 CR",
       "category": "Supermercado",
       "source": "real"
+    },
+    {
+      "id": "tx_0676",
+      "date": "2026-12-31",
+      "time": "15:50",
+      "currency": "Q",
+      "amount": 150.0,
+      "merchant": "DOMINOS 14047 SAN LUCA",
+      "category": "Restaurante",
+      "source": "real"
     }
   ]
 }
